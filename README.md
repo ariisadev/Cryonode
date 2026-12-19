@@ -1,6 +1,31 @@
 # Frostline
 
-We built Frostline for Hackstead Winterfest.
+A live demo can be found at https://domain.com
+
+Frostline is designed to help rescuers & skiers in communication. It offers preset communication nodes utilizing peer-to-peer connection the goal is to help skiers be rescued more easily. 
+
+## Installing
+
+```
+git clone https://github.com/holyarii/Frostline
+
+cd Frostline
+
+npm install
+
+npm run dev
+```
+
+## Dependencies
+
+- Node
+- Node Package Manager (NPM)
+- React
+- Vite
+
+## History
+
+Frostline was initally built for the Hackstead Winterfest of 2026.
 
 The idea was pretty simple. You're skiing with
 friends, you get separated, your hands are freezing
