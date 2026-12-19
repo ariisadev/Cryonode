@@ -415,8 +415,16 @@ export default function App() {
             <button onClick={() => sendPacket('801')}>
               [801] On search for {targetId || 'UNKNOWN'}
             </button>
+            <button onClick={() => sendPacket('802')}>
+              [802] Aborting search for {targetId || 'UNKNOWN'}
+            </button>
+            <button onClick={() => sendPacket('803')}>
+              [803] Darkness during search for {targetId || 'UNKNOWN'}
+            </button>
+            <button onClick={() => sendPacket('804')}>
+              [804] Lost during search for {targetId || 'UNKNOWN'}
+            </button>
           </div>
-
           <div className="app-note">
             <input
               placeholder="Dispatch message (999)..."
