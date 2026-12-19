@@ -1,0 +1,179 @@
+@font-face {
+    font-family: 'Open Sans';
+    src: url('./assets/OpenSans-VariableFont_wdth\,wght.ttf');
+}
+
+.app-container {
+    --app-border: #526882;
+    --app-accent: #a8e4ff;
+    width: min(100% - 24px, 34rem);
+    margin: clamp(12px, 4vw, 36px) auto;
+    border: 1px solid var(--app-border);
+    border-top: 4px solid var(--app-accent);
+    border-radius: 12px;
+    background: #111a2b;
+    padding: clamp(14px, 4vw, 28px);
+    font-family: 'Open Sans', system-ui, sans-serif;
+    line-height: 1.5;
+    color: #f2f7ff;
+    overflow-wrap: anywhere;
+}
+
+.app-header {
+    color: aliceblue;
+    margin-bottom: 8px;
+}
+
+.app-container p,
+.app-container .app-subheader {
+    margin: 0 0 8px;
+}
+
+.app-container hr {
+    border: 0;
+    border-top: 1px solid var(--app-border);
+    margin: 16px 0;
+}
+
+.app-container ul {
+    padding-inline-start: 1.25rem;
+}
+
+.app-container button,
+.app-container .app-emergency,
+.app-container input:not([type='checkbox']) {
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--app-border);
+    border-radius: 8px;
+    color: inherit;
+    font: inherit;
+}
+
+.app-container button,
+.app-container .app-emergency {
+    border-radius: 2px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.app-container button {
+    background: #fff;
+    color: #0f172a;
+}
+
+.app-container button:hover:not(:disabled) {
+    background: #e2f4ff;
+    border-color: var(--app-accent);
+}
+
+.app-container .app-emergency {
+    display: grid;
+    place-items: center;
+    background: #aa0000;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+}
+
+.app-container .app-emergency:hover {
+    background: #870000;
+    border-color: #f8aabd;
+}
+
+.app-container button:disabled {
+    color: #abbcd1;
+    background: #151f30;
+    cursor: default;
+}
+
+.app-roles button:disabled {
+    border-color: var(--app-accent);
+    color: var(--app-accent);
+}
+
+.app-container input:not([type='checkbox']) {
+    width: 100%;
+    background: #0c1524;
+}
+
+.app-container input::placeholder {
+    color: #aabbd0;
+}
+
+.app-container input[type='checkbox'] {
+    accent-color: var(--app-accent);
+    margin-inline-end: 8px;
+}
+
+.app-container :focus-visible,
+.launch-btn:focus-visible {
+    outline: 2px solid #a8e4ff;
+    outline-offset: 3px;
+}
+
+.app-roles,
+.app-compact-toggle,
+.app-link,
+.app-radius,
+.app-actions,
+.app-buttons,
+.app-note {
+    display: grid;
+    gap: 8px;
+    margin-block: 8px;
+}
+
+.app-roles,
+.app-buttons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.app-actions,
+.app-buttons {
+    gap: 4px;
+}
+
+.app-roles,
+.app-link,
+.app-note {
+    gap: 2px;
+}
+
+.app-link,
+.app-note {
+    grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.app-dispatch-link > button:last-child {
+    grid-column: 1 / -1;
+}
+
+.app-actions button,
+.app-actions .app-emergency {
+    min-height: 56px;
+}
+
+.app-actions > button:first-child,
+.app-buttons > button:first-child {
+    background: #592332;
+    border-color: #e58b9c;
+    color: #f2f7ff;
+}
+
+.app-actions > button:first-child:hover:not(:disabled),
+.app-buttons > button:first-child:hover:not(:disabled) {
+    background: #762f42;
+    border-color: #f8aabd;
+}
+
+.app-buttons button,
+.app-buttons .app-emergency {
+    min-height: clamp(68px, 18vw, 100px);
+    font-size: clamp(1rem, 3.8vw, 1.35rem);
+}
+
+.app-container .app-hidden {
+    display: none;
+}
