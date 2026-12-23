@@ -1,15 +1,12 @@
 # Frostline
 
-A live demo can be found at https://domain.com
-
 Frostline is designed to help rescuers & skiers in communication. It offers preset communication nodes utilizing peer-to-peer connection the goal is to help skiers be rescued more easily. 
 
 ## Installing
 
 ```
-git clone https://github.com/holyarii/Frostline
-
-cd Frostline
+git clone https://github.com/ariisadev/Cryonode.git
+cd Cryonode
 
 npm install
 
